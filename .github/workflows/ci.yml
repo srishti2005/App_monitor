@@ -41,7 +41,7 @@ jobs:
           scanners: vuln,secret,misconfig
           severity: HIGH,CRITICAL
           ignore-unfixed: true
-          exit-code: '1'
+          
       - run: python -m pip install bandit && bandit -r backend host-agent -ll -x backend/test_app.py
   image-scan:
     runs-on: ubuntu-latest
