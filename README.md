@@ -1,3 +1,4 @@
+![CI](https://github.com/srishti2005/App_monitor/actions/workflows/ci.yml/badge.svg)
 # AI App Monitor (Windows MVP)
 
 Windows process monitoring + C allocation instrumentation + local Ollama RCA.
