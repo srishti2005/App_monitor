@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+node_modules/
+dist/
+build/
+c-monitor/build/
+*.db
+*.sqlite3
+*.log
+allocation-events.jsonl
